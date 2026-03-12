@@ -1,0 +1,14 @@
+﻿src/lib/firebase.ts(6,23): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/firebase.ts(7,27): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/firebase.ts(8,26): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/firebase.ts(9,30): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/firebase.ts(10,34): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/firebase.ts(11,22): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/services/contactService.ts(1,31): error TS6133: 'updateDoc' is declared but its value is never read.
+src/services/storageService.ts(18,30): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(storage: FirebaseStorage, url?: string | undefined): StorageReference', gave the following error.
+    Argument of type 'FirebaseStorage | null' is not assignable to parameter of type 'FirebaseStorage'.
+      Type 'null' is not assignable to type 'FirebaseStorage'.
+  Overload 2 of 2, '(storageOrRef: FirebaseStorage | StorageReference, path?: string | undefined): StorageReference', gave the following error.
+    Argument of type 'FirebaseStorage | null' is not assignable to parameter of type 'FirebaseStorage | StorageReference'.
+      Type 'null' is not assignable to type 'FirebaseStorage | StorageReference'.
